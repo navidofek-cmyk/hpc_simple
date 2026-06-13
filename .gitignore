@@ -1,0 +1,22 @@
+# binárky solverů
+/cavity3d
+/cavity3d_mg
+/cavity3d_mpi
+*.o
+
+# build
+/gui/build/
+/build/
+
+# výstupy
+*.vtk
+*.png
+/tests/work/
+
+# tajemství a smetí
+chat/.env
+__pycache__/
+*.pyc
+
+# osobní poznámka, ne do repa
+/cti_to
